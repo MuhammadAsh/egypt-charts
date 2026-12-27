@@ -5,6 +5,6 @@
   "provider_url": "https://muhammadash.github.io/egypt-charts/",
   "title": "مساران مختلفان: الاتصالات والصناعة",
   "width": 800,
-  "height": 760,
-  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-4/\" width=\"800\" height=\"760\" frameborder=\"0\" scrolling=\"auto\" title=\"مساران مختلفان: الاتصالات والصناعة\"></iframe>"
+  "height": 590,
+  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-4/?layout=compact\" width=\"800\" height=\"590\" frameborder=\"0\" scrolling=\"auto\" title=\"مساران مختلفان: الاتصالات والصناعة\"></iframe>"
 }

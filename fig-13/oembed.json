@@ -5,6 +5,6 @@
   "provider_url": "https://muhammadash.github.io/egypt-charts/",
   "title": "من الحماية الاجتماعية إلى الاستقلال الاقتصادي",
   "width": 800,
-  "height": 760,
-  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-13/\" width=\"800\" height=\"760\" frameborder=\"0\" scrolling=\"auto\" title=\"من الحماية الاجتماعية إلى الاستقلال الاقتصادي\"></iframe>"
+  "height": 670,
+  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-13/?layout=compact\" width=\"800\" height=\"670\" frameborder=\"0\" scrolling=\"auto\" title=\"من الحماية الاجتماعية إلى الاستقلال الاقتصادي\"></iframe>"
 }

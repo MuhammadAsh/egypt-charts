@@ -5,6 +5,6 @@
   "provider_url": "https://muhammadash.github.io/egypt-charts/",
   "title": "فقر التعلم ومستهدفات البرنامج الجديد",
   "width": 800,
-  "height": 760,
-  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-11/\" width=\"800\" height=\"760\" frameborder=\"0\" scrolling=\"auto\" title=\"فقر التعلم ومستهدفات البرنامج الجديد\"></iframe>"
+  "height": 525,
+  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-11/?layout=compact\" width=\"800\" height=\"525\" frameborder=\"0\" scrolling=\"auto\" title=\"فقر التعلم ومستهدفات البرنامج الجديد\"></iframe>"
 }

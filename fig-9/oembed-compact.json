@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "type": "rich",
+  "provider_name": "Egypt Economic Reform Charts",
+  "provider_url": "https://muhammadash.github.io/egypt-charts/",
+  "title": "المخصصات المالية في موازنة 2025/2026",
+  "width": 800,
+  "height": 475,
+  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-9/?layout=compact\" width=\"800\" height=\"475\" frameborder=\"0\" scrolling=\"auto\" title=\"المخصصات المالية في موازنة 2025/2026\"></iframe>"
+}

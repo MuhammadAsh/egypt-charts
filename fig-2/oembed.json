@@ -5,6 +5,6 @@
   "provider_url": "https://muhammadash.github.io/egypt-charts/",
   "title": "تطور معدل النمو الاقتصادي الحقيقي",
   "width": 800,
-  "height": 760,
-  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-2/\" width=\"800\" height=\"760\" frameborder=\"0\" scrolling=\"auto\" title=\"تطور معدل النمو الاقتصادي الحقيقي\"></iframe>"
+  "height": 485,
+  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-2/?layout=compact\" width=\"800\" height=\"485\" frameborder=\"0\" scrolling=\"auto\" title=\"تطور معدل النمو الاقتصادي الحقيقي\"></iframe>"
 }

@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "type": "rich",
+  "provider_name": "Egypt Economic Reform Charts",
+  "provider_url": "https://muhammadash.github.io/egypt-charts/",
+  "title": "تطور عدد المشتغلين في مصر",
+  "width": 800,
+  "height": 485,
+  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-7/?layout=compact\" width=\"800\" height=\"485\" frameborder=\"0\" scrolling=\"auto\" title=\"تطور عدد المشتغلين في مصر\"></iframe>"
+}

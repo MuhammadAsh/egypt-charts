@@ -5,6 +5,6 @@
   "provider_url": "https://muhammadash.github.io/egypt-charts/",
   "title": "حصة القطاع الخاص من الاستثمارات المنفذة",
   "width": 800,
-  "height": 760,
-  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-3/\" width=\"800\" height=\"760\" frameborder=\"0\" scrolling=\"auto\" title=\"حصة القطاع الخاص من الاستثمارات المنفذة\"></iframe>"
+  "height": 525,
+  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-3/?layout=compact\" width=\"800\" height=\"525\" frameborder=\"0\" scrolling=\"auto\" title=\"حصة القطاع الخاص من الاستثمارات المنفذة\"></iframe>"
 }

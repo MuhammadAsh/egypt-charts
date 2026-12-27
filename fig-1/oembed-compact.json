@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "type": "rich",
+  "provider_name": "Egypt Economic Reform Charts",
+  "provider_url": "https://muhammadash.github.io/egypt-charts/",
+  "title": "مستهدفات الإصلاح لعام 2020 مقابل المتحقق",
+  "width": 800,
+  "height": 435,
+  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-1/?layout=compact\" width=\"800\" height=\"435\" frameborder=\"0\" scrolling=\"auto\" title=\"مستهدفات الإصلاح لعام 2020 مقابل المتحقق\"></iframe>"
+}

@@ -5,6 +5,6 @@
   "provider_url": "https://muhammadash.github.io/egypt-charts/",
   "title": "العلاقة المتبادلة بين التنمية البشرية والنمو الاقتصادي",
   "width": 800,
-  "height": 760,
-  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-14/\" width=\"800\" height=\"760\" frameborder=\"0\" scrolling=\"auto\" title=\"العلاقة المتبادلة بين التنمية البشرية والنمو الاقتصادي\"></iframe>"
+  "height": 710,
+  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-14/?layout=compact\" width=\"800\" height=\"710\" frameborder=\"0\" scrolling=\"auto\" title=\"العلاقة المتبادلة بين التنمية البشرية والنمو الاقتصادي\"></iframe>"
 }

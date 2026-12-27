@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "type": "rich",
+  "provider_name": "Egypt Economic Reform Charts",
+  "provider_url": "https://muhammadash.github.io/egypt-charts/",
+  "title": "تطور الفقر في مصر والمستهدفات",
+  "width": 800,
+  "height": 565,
+  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/fig-5/?layout=compact\" width=\"800\" height=\"565\" frameborder=\"0\" scrolling=\"auto\" title=\"تطور الفقر في مصر والمستهدفات\"></iframe>"
+}
