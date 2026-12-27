@@ -65,4 +65,34 @@ if(f.charts){
 if(f.flow)renderFlow(f,root);
 if(f.note)root.append(E('div','note',f.note));
 const foot=E('div','source');foot.append(E('strong','','المصادر: '));for(const [label,url] of f.sources){const a=E('a','',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';foot.append(a)}root.append(foot);
+</script><script>
+/* Adapt the embedded frame to its content using WordPress's native oEmbed height protocol. */
+(() => {
+  const secret = new URLSearchParams(location.hash.replace(/^#\??/, '')).get('secret');
+  const root = document.getElementById('figure');
+  if (window.parent === window || !secret || !/^[a-zA-Z0-9]+$/.test(secret) || !root) return;
+  let lastHeight = -1;
+  let pending = false;
+  function report(force = false) {
+    const rect = root.getBoundingClientRect();
+    const padding = parseFloat(getComputedStyle(document.body).paddingBottom) || 0;
+    const height = Math.max(200, Math.ceil(rect.bottom + window.scrollY + padding + 3));
+    if (!force && height === lastHeight) return;
+    lastHeight = height;
+    window.parent.postMessage({message: 'height', value: height, secret}, '*');
+  }
+  function schedule() {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(() => { pending = false; report(); });
+  }
+  new ResizeObserver(schedule).observe(root);
+  window.addEventListener('resize', schedule);
+  window.addEventListener('load', () => report(true));
+  window.addEventListener('message', event => {
+    if (event.source === window.parent && event.data?.secret === secret && event.data?.message === 'ready') report(true);
+  });
+  document.fonts?.ready.then(() => report(true));
+  [0, 200, 800, 2000].forEach(delay => setTimeout(() => report(true), delay));
+})();
 </script></body></html>
