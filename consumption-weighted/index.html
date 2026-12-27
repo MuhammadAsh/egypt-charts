@@ -1,6 +1,6 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>حصة بنود استهلاك الأسرة، موزونة بعدد الأفراد (2023/2024)</title><link rel="alternate" type="application/json+oembed" href="https://muhammadash.github.io/egypt-charts/consumption-weighted/oembed.json" title="حصة بنود استهلاك الأسرة، موزونة بعدد الأفراد (2023/2024)"><style>
 :root{color-scheme:light;--background:#fff;--foreground:#243335;--muted-foreground:#5a6668;--border:#d3dbd7;--font-size-base:13px;--viz-series-1:#efbc97;--viz-series-2:#8d9293;--viz-series-3:#b5d2b3;--viz-series-4:#e59a55;--viz-series-5:#37747b;--viz-series-6:#d5d6d1}
-*{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--background);color:var(--foreground);font:13px/1.5 Tahoma,Arial,sans-serif}body{padding:10px 12px}main{width:100%;max-width:1000px;margin:auto}h2{margin:0;font-size:18px;font-weight:700;line-height:1.5}p{margin:0}.text-small{font-size:11.5px}.text-muted{color:var(--muted-foreground)}.form-label{display:grid;gap:4px;font-weight:600}.form-select{width:100%;min-height:34px;padding:6px 8px;border:1px solid var(--border);border-radius:5px;background:#fff;color:var(--foreground);font:inherit;direction:rtl}.form-select:focus-visible{outline:2px solid #37747b;outline-offset:2px}.tabular-nums{font-variant-numeric:tabular-nums}.cursor-interaction{cursor:pointer}#egypt-consumption-weighted .value-label{stroke:var(--background);stroke-width:2px}#egypt-consumption-weighted .source{line-height:1.55}#egypt-consumption-weighted .breakdown{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:3px 12px!important}
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--background);color:var(--foreground);font:13px/1.5 Tahoma,Arial,sans-serif}body{padding:8px 12px}main{width:100%;max-width:1000px;margin:auto}h2{margin:0;font-size:18px;font-weight:700;line-height:1.5}p{margin:0}.text-small{font-size:11.5px}.text-muted{color:var(--muted-foreground)}.form-label{display:grid;gap:4px;font-weight:600}.form-select{width:100%;min-height:34px;padding:6px 8px;border:1px solid var(--border);border-radius:5px;background:#fff;color:var(--foreground);font:inherit;direction:rtl}.form-select:focus-visible{outline:2px solid #37747b;outline-offset:2px}.tabular-nums{font-variant-numeric:tabular-nums}.cursor-interaction{cursor:pointer}#egypt-consumption-weighted .value-label{stroke:var(--background);stroke-width:2px}#egypt-consumption-weighted .source{line-height:1.55}#egypt-consumption-weighted .breakdown{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:3px 12px!important}
 @media(max-width:420px){body{padding:8px}h2{font-size:16px}#egypt-consumption-weighted .breakdown{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head><body><main><div id="egypt-consumption-weighted" dir="rtl">
   <div class="heading">
@@ -19,7 +19,7 @@
   <p class="text-small text-muted source">المصدر: الجهاز المركزي للتعبئة العامة والإحصاء، بحث 2023/2024، المجلد الرابع، جدول 1-10. الأوزان من 96,802 فردًا في العينة، وليست تعدادًا سكانيًا.</p>
 </div>
 <style>
-  #egypt-consumption-weighted { display:grid; gap:calc(var(--font-size-base) * .75); color:var(--foreground); }
+  #egypt-consumption-weighted { display:grid; gap:6px; color:var(--foreground); }
   #egypt-consumption-weighted .heading {display:grid;gap:calc(var(--font-size-base) * .3)}
   #egypt-consumption-weighted .legend {display:flex;flex-wrap:wrap;column-gap:calc(var(--font-size-base) * .9);row-gap:calc(var(--font-size-base) * .4)}
   #egypt-consumption-weighted .legend-item {display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
@@ -93,7 +93,7 @@
   function draw(){
     const width=Math.floor(root.getBoundingClientRect().width);if(width<250)return;
     w=width;
-    const left=64,right=10,top=10,ph=width<420?245:285,base=top+ph,pw=width-left-right,height=base+103;
+    const left=64,right=10,top=10,ph=width<420?210:240,base=top+ph,pw=width-left-right,height=base+103;
     svg.setAttribute('viewBox','0 0 '+width+' '+height);svg.setAttribute('height',height);svg.replaceChildren();
     add('title',{},'توزيع الاستهلاك حسب فئة إنفاق الأسرة، بأوزان عدد الأفراد');
     add('desc',{},'المحور الأفقي نسبة تراكمية من أفراد العينة، والمحور الرأسي حصة بند الاستهلاك. كل عمود يمثل فئة واحدة.');
