@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "type": "rich",
+  "provider_name": "Egypt Economic Reform Charts",
+  "provider_url": "https://muhammadash.github.io/egypt-charts/",
+  "title": "حصة بنود استهلاك الأسرة، موزونة بعدد الأفراد (2023/2024)",
+  "width": 800,
+  "height": 670,
+  "html": "<iframe src=\"https://muhammadash.github.io/egypt-charts/consumption-weighted/\" width=\"800\" height=\"670\" frameborder=\"0\" scrolling=\"auto\" title=\"حصة بنود استهلاك الأسرة، موزونة بعدد الأفراد (2023/2024)\"></iframe>"
+}

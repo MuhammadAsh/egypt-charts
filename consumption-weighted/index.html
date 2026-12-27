@@ -1,0 +1,138 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>حصة بنود استهلاك الأسرة، موزونة بعدد الأفراد (2023/2024)</title><link rel="alternate" type="application/json+oembed" href="https://muhammadash.github.io/egypt-charts/consumption-weighted/oembed.json" title="حصة بنود استهلاك الأسرة، موزونة بعدد الأفراد (2023/2024)"><style>
+:root{color-scheme:light;--background:#fff;--foreground:#243335;--muted-foreground:#5a6668;--border:#d3dbd7;--font-size-base:13px;--viz-series-1:#efbc97;--viz-series-2:#8d9293;--viz-series-3:#b5d2b3;--viz-series-4:#e59a55;--viz-series-5:#37747b;--viz-series-6:#d5d6d1}
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--background);color:var(--foreground);font:13px/1.5 Tahoma,Arial,sans-serif}body{padding:10px 12px}main{width:100%;max-width:1000px;margin:auto}h2{margin:0;font-size:18px;font-weight:700;line-height:1.5}p{margin:0}.text-small{font-size:11.5px}.text-muted{color:var(--muted-foreground)}.form-label{display:grid;gap:4px;font-weight:600}.form-select{width:100%;min-height:34px;padding:6px 8px;border:1px solid var(--border);border-radius:5px;background:#fff;color:var(--foreground);font:inherit;direction:rtl}.form-select:focus-visible{outline:2px solid #37747b;outline-offset:2px}.tabular-nums{font-variant-numeric:tabular-nums}.cursor-interaction{cursor:pointer}#egypt-consumption-weighted .value-label{stroke:var(--background);stroke-width:2px}#egypt-consumption-weighted .source{line-height:1.55}#egypt-consumption-weighted .breakdown{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:3px 12px!important}
+@media(max-width:420px){body{padding:8px}h2{font-size:16px}#egypt-consumption-weighted .breakdown{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body><main><div id="egypt-consumption-weighted" dir="rtl">
+  <div class="heading">
+    <h2>حصة بنود استهلاك الأسرة حسب فئة الإنفاق السنوي</h2>
+    <p class="text-small text-muted">مصر 2023/2024 · عرض العمود يتناسب مع عدد الأفراد في الفئة · الفئات بالألف جنيه سنويًا</p>
+  </div>
+  <div class="legend" aria-label="بنود الاستهلاك"></div>
+  <svg class="plot" role="img" aria-label="أعمدة مكدسة متفاوتة العرض: توزيع بنود الاستهلاك حسب فئات إنفاق الأسرة وحصتها من 96802 فرد في العينة"></svg>
+  <label class="form-label">استكشف فئة الإنفاق (ألف جنيه سنويًا للأسرة)
+    <select class="form-select" aria-label="فئة الإنفاق السنوي للأسرة"></select>
+  </label>
+  <div class="selected" aria-live="polite">
+    <div class="selection-line"><strong class="selection-name"></strong><span class="selection-size tabular-nums"></span></div>
+    <div class="breakdown"></div>
+  </div>
+  <p class="text-small text-muted source">المصدر: الجهاز المركزي للتعبئة العامة والإحصاء، بحث 2023/2024، المجلد الرابع، جدول 1-10. الأوزان من 96,802 فردًا في العينة، وليست تعدادًا سكانيًا.</p>
+</div>
+<style>
+  #egypt-consumption-weighted { display:grid; gap:calc(var(--font-size-base) * .75); color:var(--foreground); }
+  #egypt-consumption-weighted .heading {display:grid;gap:calc(var(--font-size-base) * .3)}
+  #egypt-consumption-weighted .legend {display:flex;flex-wrap:wrap;column-gap:calc(var(--font-size-base) * .9);row-gap:calc(var(--font-size-base) * .4)}
+  #egypt-consumption-weighted .legend-item {display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+  #egypt-consumption-weighted .swatch {width:11px;height:11px;border-radius:2px;flex:none}
+  #egypt-consumption-weighted .plot {display:block;width:100%;overflow:visible;direction:ltr}
+  #egypt-consumption-weighted .plot text {fill:var(--foreground);font-size:12px;font-weight:400}
+  #egypt-consumption-weighted .plot .axis-label {fill:var(--muted-foreground)}
+  #egypt-consumption-weighted .plot .axis-title {fill:var(--foreground)}
+  #egypt-consumption-weighted .plot .group-name {font-size:11px}
+  #egypt-consumption-weighted .value-label {paint-order:stroke;stroke:var(--background);stroke-width:2.2px;stroke-linejoin:round}
+  #egypt-consumption-weighted .selected {display:grid;gap:calc(var(--font-size-base)*.5)}
+  #egypt-consumption-weighted .selection-line {display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  #egypt-consumption-weighted .selection-size {color:var(--muted-foreground)}
+  #egypt-consumption-weighted .breakdown {display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:8px}
+  #egypt-consumption-weighted .breakdown-item {display:flex;align-items:center;justify-content:space-between;gap:5px}
+  #egypt-consumption-weighted .breakdown-label {display:flex;align-items:center;gap:5px}
+</style>
+<script>
+(() => {
+  const root = document.getElementById('egypt-consumption-weighted');
+  if (!root) return;
+  const rows = [
+    ['أقل من 30',14,[50.63,29.59,7.73,1.91,0,10.14]],
+    ['30–40',109,[45.82,31.66,9.83,1.55,0.16,10.98]],
+    ['40–50',383,[42.95,33.79,9.85,2.09,0.09,11.23]],
+    ['50–60',1007,[42.43,33.67,9.4,2.26,0.23,12.01]],
+    ['60–70',2104,[43.4,30.49,9.16,2.55,0.47,13.93]],
+    ['70–80',3837,[43.56,28.05,8.95,2.77,0.71,15.96]],
+    ['80–90',5607,[43.29,26.04,8.75,3.12,1.01,17.79]],
+    ['90–105',11334,[43.48,23.71,8.57,3.29,1.57,19.38]],
+    ['105–120',13096,[42.78,21.96,9.07,3.57,2.2,20.42]],
+    ['120–135',12549,[42.12,20.49,8.71,3.94,3.06,21.68]],
+    ['135–150',10911,[42,19.4,8.32,4.31,3.58,22.39]],
+    ['150–170',11400,[40.58,18.22,9,4.71,4.35,23.14]],
+    ['170–190',7536,[39.38,17.2,9.91,5.28,4.8,23.43]],
+    ['190–230',8643,[37.74,16.34,10.23,5.79,5.62,24.28]],
+    ['230–270',3373,[35.37,15.47,10.42,6.7,6.24,25.8]],
+    ['270–310',1611,[34.02,16.33,8.63,7.76,8.6,24.66]],
+    ['310–390',1715,[30.16,14.96,10.55,9.06,9.06,26.21]],
+    ['390 فأكثر',1573,[25.39,15.79,11.49,13.45,9.79,24.09]]
+  ];
+  const names = ['الطعام والشراب','المسكن','الصحة','النقل','التعليم','بقية البنود'];
+  const colors = names.map((_,i)=>'var(--viz-series-'+(i+1)+')');
+  const total = rows.reduce((s,r)=>s+r[1],0);
+  const fmt = n=>n.toLocaleString('en-US');
+  const pct = n=>n.toFixed(2)+'%';
+  let selected=8, w=0;
+  const svg=root.querySelector('.plot'), sel=root.querySelector('select');
+  const legend=root.querySelector('.legend');
+  names.forEach((name,i)=>{
+    const item=document.createElement('span');item.className='legend-item';
+    const swatch=document.createElement('i');swatch.className='swatch';swatch.style.background=colors[i];
+    item.append(swatch,document.createTextNode(name));legend.append(item);
+  });
+  rows.forEach((r,i)=>{const opt=document.createElement('option');opt.value=i;opt.textContent=r[0]+' — '+(100*r[1]/total).toFixed(2)+'% من الأفراد';sel.append(opt)});
+  sel.value=String(selected);
+  const ns='http://www.w3.org/2000/svg';
+  const el=(tag,attrs={},label=null)=>{const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(label!==null)n.textContent=label;return n};
+  const add=(tag,attrs,label)=>{const n=el(tag,attrs,label);svg.append(n);return n};
+  function detail(i){
+    const r=rows[i];root.querySelector('.selection-name').textContent=r[0]+' ألف جنيه سنويًا';
+    root.querySelector('.selection-size').textContent=fmt(r[1])+' فردًا · '+(r[1]/total*100).toFixed(r[1]/total*100<0.1?3:2)+'% من العينة';
+    const b=root.querySelector('.breakdown');b.replaceChildren();
+    r[2].forEach((v,j)=>{
+      const div=document.createElement('div');div.className='breakdown-item';
+      const lbl=document.createElement('span');lbl.className='breakdown-label text-small';
+      const swatch=document.createElement('i');swatch.className='swatch';swatch.style.background=colors[j];
+      lbl.append(swatch,document.createTextNode(names[j]));const val=document.createElement('span');val.className='tabular-nums';val.textContent=pct(v);div.append(lbl,val);b.append(div);
+    });
+  }
+  function draw(){
+    const width=Math.floor(root.getBoundingClientRect().width);if(width<250)return;
+    w=width;
+    const left=64,right=10,top=10,ph=width<420?245:285,base=top+ph,pw=width-left-right,height=base+103;
+    svg.setAttribute('viewBox','0 0 '+width+' '+height);svg.setAttribute('height',height);svg.replaceChildren();
+    add('title',{},'توزيع الاستهلاك حسب فئة إنفاق الأسرة، بأوزان عدد الأفراد');
+    add('desc',{},'المحور الأفقي نسبة تراكمية من أفراد العينة، والمحور الرأسي حصة بند الاستهلاك. كل عمود يمثل فئة واحدة.');
+    const y=p=>base-ph*p/100;
+    [0,20,40,60,80,100].forEach(t=>{
+      add('line',{x1:left,x2:left+pw,y1:y(t),y2:y(t),stroke:'var(--border)','stroke-width':0.7});
+      add('text',{x:left-8,y:y(t)+4,'text-anchor':'end',class:'axis-label'},t+'%');
+    });
+    add('text',{transform:'translate(14 '+(top+ph/2)+') rotate(-90)','text-anchor':'middle',class:'axis-title','data-axis':'y'},'حصة بند الاستهلاك (%)');
+    let cum=0;
+    rows.forEach((r,i)=>{
+      const x=left+pw*cum/total,bw=pw*r[1]/total;let s=0;
+      const g=add('g',{'aria-label':r[0]+' ألف جنيه، '+fmt(r[1])+' فردًا: '+pct(r[1]/total*100)});
+      r[2].forEach((v,j)=>{
+        if(v>0)g.append(el('rect',{x:x,y:y(s+v),width:Math.max(0,bw),height:Math.max(0,ph*v/100),fill:colors[j]}));
+        if(v>=13 && bw>=43)g.append(el('text',{x:x+bw/2,y:y(s+v/2)+4,'text-anchor':'middle',class:'value-label','pointer-events':'none'},Math.round(v)+'%'));
+        s+=v;
+      });
+      if(bw>=2.5 && i>0)g.append(el('line',{x1:x,x2:x,y1:top,y2:base,stroke:'var(--background)','stroke-width':0.75,'pointer-events':'none'}));
+      if(bw>=23){
+        g.append(el('text',{transform:'translate('+(x+bw/2+3)+' '+(base+9)+') rotate(-65)','text-anchor':'end',class:'group-name',direction:'ltr'},r[0]));
+      }
+      const hit=el('rect',{x:x,y:top,width:bw,height:ph,fill:'transparent',class:'cursor-interaction','data-tooltip':r[0]+' ألف جنيه | '+fmt(r[1])+' فرد | '+pct(r[1]/total*100)+' من العينة'});
+      hit.addEventListener('pointerenter',()=>detail(i));
+      hit.addEventListener('pointerleave',()=>detail(selected));
+      hit.addEventListener('click',()=>{selected=i;sel.value=String(i);detail(i);draw()});
+      g.append(hit);
+      if(i===selected&&bw>2)g.append(el('line',{x1:x+1,x2:x+bw-1,y1:base+1,y2:base+1,stroke:'var(--foreground)','stroke-width':3,'pointer-events':'none'}));
+      cum+=r[1];
+    });
+    add('rect',{'data-chart-frame':'',x:left,y:top,width:pw,height:ph,fill:'none',stroke:'var(--border)','stroke-width':0.75,'pointer-events':'none'});
+    const tickY=base+67;
+    const ticks=width<420?[0,50,100]:[0,25,50,75,100];
+    ticks.forEach(t=>{const x=left+pw*t/100;add('line',{x1:x,x2:x,y1:tickY-14,y2:tickY-9,stroke:'var(--border)'});add('text',{x,y:tickY,'text-anchor':t===0?'start':t===100?'end':'middle',class:'axis-label'},t+'%')});
+    add('text',{x:left+pw/2,y:base+94,'text-anchor':'middle',class:'axis-title','data-axis':'x'},'الحصة التراكمية من أفراد العينة');
+  }
+  sel.addEventListener('change',()=>{selected=Number(sel.value);detail(selected);draw()});
+  detail(selected);draw();
+  const observer=new ResizeObserver(()=>{if(Math.abs(root.getBoundingClientRect().width-w)>1)draw()});observer.observe(root);
+})();
+</script>
+</main><script>(()=>{const report=()=>{const secret=new URLSearchParams(location.hash.replace(/^#\??/,'')).get('secret');if(secret&&parent!==window){parent.postMessage({message:'height',value:String(Math.ceil(document.querySelector('main').getBoundingClientRect().height+20)),secret},'*')}};new ResizeObserver(report).observe(document.querySelector('main'));window.addEventListener('load',report)})();</script></body></html>
